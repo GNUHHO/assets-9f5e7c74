@@ -1,1 +1,1 @@
-{"run":"50532932418","url":"","port":"8080","health":"","restarts":0,"up":24,"ts":1797710389,"status":"running","err":"","next":"","next_ts":0}
+{"run":"50532932418","url":"https://essay-upload-behavior-dictionary.trycloudflare.com","port":"8080","health":"bad-000-1","restarts":0,"up":102,"ts":1797710467,"status":"running","err":"","next":"","next_ts":0}
