@@ -1,1 +1,1 @@
-{"run":"50532932418","url":"https://essay-upload-behavior-dictionary.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":18627,"ts":1797728992,"status":"running","err":"","next":"","next_ts":0}
+{"run":"50532932418","url":"https://essay-upload-behavior-dictionary.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":18931,"ts":1797729296,"status":"running","err":"2026-12-20 01:13:11,110 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error","next":"","next_ts":0}
